@@ -81,7 +81,7 @@ Because PF and DF share the same spectrum, the collection geometry factor cancel
 
 **Why all the fuss about spheres?**  
 Integrating spheres are the only way to capture all photons, including those wave-guided in the substrate – without them PF is routinely over-estimated and DF under-estimated  
-[pmc.ncbi.nlm.nih.gov]([https://pubs.acs.org/doi/10.1021/ac2021954)  
+[ACS article](https://pubs.acs.org/doi/10.1021/ac2021954)  
 
 
 If your film is thicker or highly scattering, add a front-face reference standard (e.g. quinine bisulfate film) to correct for re-absorption; the uncertainty will still be larger (~±20 %).

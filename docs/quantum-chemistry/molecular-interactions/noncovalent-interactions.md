@@ -302,7 +302,7 @@ Title Card Required
 ```
 
 Perform counterpoise calculations for the dimer and monomers to get the CP-corrected interaction energy.  
-use this form to get the [interaction energy](int-energy-2.xlsx)
+use this form to get the [interaction energy](../../../data/tabular/int-energy-2.xlsx)
 
 # Interaction Energy: Understanding ΔE, ΔH, and ΔG
 

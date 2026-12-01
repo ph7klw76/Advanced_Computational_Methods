@@ -194,9 +194,9 @@ Outputs:
 
 Usage example:
   python eq2_effective_coupling.py \
-    --hess PI7_T1.hess \
-    --nac  NAC.txt \
-    --soc  P7-3.out \
+    --hess data/orca/PI7_T1.hess \
+    --nac  data/orca/NAC.txt \
+    --soc  data/orca/P7-3.out \
     --gap  0.087 \
     --dq   0.01 --dq_unit bohr \
     --soc_units hartree \
@@ -500,13 +500,17 @@ def main():
 if __name__ == "__main__":
     if len(sys.argv) == 1:
         print("Usage example:")
-        print("  python eq2_effective_coupling.py --hess PI7_T1.hess --nac NAC.txt --soc P7-3.out --gap 0.087 --den 0.10 --dq 0.01 --dq_unit bohr --soc_units hartree")
+        print("  python eq2_effective_coupling.py --hess data/orca/PI7_T1.hess --nac data/orca/NAC.txt --soc data/orca/P7-3.out --gap 0.087 --den 0.10 --dq 0.01 --dq_unit bohr --soc_units hartree")
         sys.exit(0)
     main()
 
 ```
 
-python eq2_effective_coupling.py --hess PI7_T1.hess --nac NAC.txt --soc P7-3.out --gap 0.087 --den 0.10 --dq 0.01 --dq_unit bohr --soc_units hartree --out_prefix results
+From the repository root, run the script copied from the block above.
+
+```console
+python eq2_effective_coupling.py --hess data/orca/PI7_T1.hess --nac data/orca/NAC.txt --soc data/orca/P7-3.out --gap 0.087 --den 0.10 --dq 0.01 --dq_unit bohr --soc_units hartree --out_prefix results
+```
 
 the gap is the theoretical 3CT–3LE gap at that same geometry and level of theory (the one ORCA “saw” when it produced the NACME)
 --den = experimental ³CT–³LE gap from 77 K phosphorescence
@@ -514,7 +518,7 @@ the gap is the theoretical 3CT–3LE gap at that same geometry and level of theo
 PI7.T1,hess is the T1 opt freq
 the soc is the ISC spin-vibronic output per mode using ISC moduie
 
-[hess](PI7_T1.hess) --[nac](NAC.txt) --[soc](P7-3.out)
+[hess](../../../data/orca/PI7_T1.hess) --[nac](../../../data/orca/NAC.txt) --[soc](../../../data/orca/P7-3.out)
 <img width="653" height="573" alt="image" src="https://github.com/user-attachments/assets/f506287f-5ddf-40a8-9969-c17e123e9838" />
 
 <img width="1075" height="727" alt="image" src="https://github.com/user-attachments/assets/a0a034df-c8ec-4f85-bd19-290f15bfff75" />

@@ -122,8 +122,8 @@ More example
 import pandas as pd
 
 # Read a CSV file into a Pandas DataFrame
-# Assume 'data.csv' is a file with columns: 'ID', 'Name', 'Age', 'Salary'
-df = pd.read_csv("data_1.csv")
+# Run from the repository root. The columns are ID, Name, Age, and Salary.
+df = pd.read_csv("data/tabular/data_1.csv")
 
 # Display the first few rows of the DataFrame
 print("Original DataFrame:")
@@ -152,7 +152,7 @@ df_cleaned = df_cleaned.reset_index(drop=True)
 print("\nDataFrame after resetting index:")
 print(df_cleaned.head())
 ```
-Please download this [data_1.csv](https://github.com/ph7klw76/Advanced_Computational_Methods/blob/main/data_1.csv) file to run
+This example uses [data_1.csv](../../data/tabular/data_1.csv) from the repository.
 
 # Codes that create a user interface
 
@@ -177,9 +177,9 @@ os: Used for file path manipulations.
 
 The code sets up two global variables (theoretical_df and experimental_df) that will hold the loaded data. They begin as None so the program knows if data has been loaded or not.
 
-The data for theoretical_df can be found [here](https://github.com/ph7klw76/Advanced_Computational_Methods/blob/main/absorption-theory.txt)
+The data for theoretical_df can be found [here](../../data/spectroscopy/absorption-theory.txt)
 
-The data for experimental_df can be found [here](https://github.com/ph7klw76/Advanced_Computational_Methods/blob/main/experiment.txt)
+The data for experimental_df can be found [here](../../data/spectroscopy/experiment.txt)
 
 ## 2.Loading Theoretical Data
 

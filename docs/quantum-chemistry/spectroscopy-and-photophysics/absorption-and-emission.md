@@ -961,6 +961,8 @@ root.mainloop()
 
 ## Shift the emission
 
+Run the example from the repository root with your theoretical spectrum saved as `theory.txt`. Both inputs must use wavelength in nanometres in the first column. The [bundled experimental spectrum](../../../data/spectroscopy/experiment.txt) uses this format. To use the [bundled theoretical spectrum](../../../data/spectroscopy/absorption-theory.txt), first convert its energy column from electronvolts to wavelength.
+
 ```python
 import tkinter as tk
 from tkinter import filedialog
@@ -994,7 +996,7 @@ def find_peak_x(xs, ys):
     return xs[idx_max]
 
 class SpectraAligner(tk.Tk):
-    def __init__(self, theory_file="theory.txt", exp_file="experiment.txt"):
+    def __init__(self, theory_file="theory.txt", exp_file="data/spectroscopy/experiment.txt"):
         super().__init__()
         self.title("Spectra Alignment")
 
@@ -1089,7 +1091,7 @@ class SpectraAligner(tk.Tk):
             print(f"Shifted data saved to: {filename}")
 
 if __name__ == "__main__":
-    app = SpectraAligner("theory.txt", "experiment.txt")
+    app = SpectraAligner("theory.txt", "data/spectroscopy/experiment.txt")
     app.mainloop()
 ```
 ## OVERSHOOT in Tail side of emission Spectra

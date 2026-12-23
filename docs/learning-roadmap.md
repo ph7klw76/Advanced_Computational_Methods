@@ -418,6 +418,7 @@ Energy Barriers for Rotation and Conformational Isomerism
 5. [Singlet and Triplet Exciton Dynamics](quantum-chemistry/spectroscopy-and-photophysics/singlet-and-triplet-exciton-dynamics.md): For designing efficient OLED materials.
    
 6. [Triplet-Triplet Annihilation (TTA)](quantum-chemistry/spectroscopy-and-photophysics/triplet-triplet-annihilation.md)
+   - [Triplet–Triplet Annihilation Upconversion](https://tta-upconversion-ph7klw76.deepmindwoon.chatgpt.site/) for visible-light 3D micro- and nanoprinting (password required)
    
 7. [Internal Conversion (IC)](quantum-chemistry/spectroscopy-and-photophysics/internal-conversion.md)
 

@@ -15,6 +15,7 @@ python -X utf8 examples/python/projectile_motion.py
 | [Projectile motion](python/projectile_motion.py) | Computes launch angles with quadratic drag | NumPy |
 | [Maze game](python/maze_game.py) | Demonstrates a Tkinter event loop and keyboard input | Tkinter, included with standard desktop Python distributions |
 | [Molecular conjugation](python/molecular_conjugation.py) | Visualizes conjugation and colour | PyQt5 |
+| [TTA upconversion scripts](https://tta-upconversion-ph7klw76.deepmindwoon.chatgpt.site/#files) | Unlock the [study note](https://tta-upconversion-ph7klw76.deepmindwoon.chatgpt.site/) to download the Python examples | Shared password required. See the note for dependencies. |
 | [Double-slit interference](python/double_slit.py) | Visualizes an interference pattern | NumPy, Matplotlib, PyQt5. `qdarkstyle` is optional. |
 | [Standing waves](python/standing_waves.py) | Visualizes the infinite potential well and hydrogen orbitals | NumPy, Matplotlib, PyQt5, SciPy |
 | [Quantum tunnelling](python/quantum_tunnelling.py) | Animates a wave packet and writes `quantum_tunneling.gif` | `numpy<2.4`, Matplotlib, Pillow |

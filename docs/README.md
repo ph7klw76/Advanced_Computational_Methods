@@ -126,6 +126,7 @@ Start with basis sets and electronic structure, then explore intermolecular inte
 - [Reorganization energy for reverse intersystem crossing](quantum-chemistry/spectroscopy-and-photophysics/reorganization-energy-for-reverse-intersystem-crossing.md)
 - [Singlet and triplet exciton dynamics](quantum-chemistry/spectroscopy-and-photophysics/singlet-and-triplet-exciton-dynamics.md)
 - [Triplet triplet annihilation](quantum-chemistry/spectroscopy-and-photophysics/triplet-triplet-annihilation.md)
+- [Triplet–Triplet Annihilation Upconversion](https://tta-upconversion-ph7klw76.deepmindwoon.chatgpt.site/) · Password required · [Offline access](quantum-chemistry/spectroscopy-and-photophysics/triplet-triplet-annihilation-upconversion.md)
 - [Diradical character](quantum-chemistry/spectroscopy-and-photophysics/diradical-character.md)
 - [Two photon absorption](quantum-chemistry/spectroscopy-and-photophysics/two-photon-absorption.md)
 - [Triplet excited state absorption](quantum-chemistry/spectroscopy-and-photophysics/triplet-excited-state-absorption.md)
